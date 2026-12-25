@@ -1,0 +1,17 @@
+PS C:\Users\19737\Desktop\工作区\spider_lab12> C:\Users\19737\AppData\Local\Python\pythoncore-3.14-64\python.exe task1_pagination.py
+第  1 页：10 条，累计 10 条，URL=https://quotes.toscrape.com/
+第  2 页：10 条，累计 20 条，URL=https://quotes.toscrape.com/page/2/
+第  3 页：10 条，累计 30 条，URL=https://quotes.toscrape.com/page/3/
+第  4 页：10 条，累计 40 条，URL=https://quotes.toscrape.com/page/4/
+第  5 页：10 条，累计 50 条，URL=https://quotes.toscrape.com/page/5/
+第  6 页：10 条，累计 60 条，URL=https://quotes.toscrape.com/page/6/
+第  7 页：10 条，累计 70 条，URL=https://quotes.toscrape.com/page/7/
+第  8 页：10 条，累计 80 条，URL=https://quotes.toscrape.com/page/8/
+第  9 页：10 条，累计 90 条，URL=https://quotes.toscrape.com/page/9/
+第 10 页：10 条，累计 100 条，URL=https://quotes.toscrape.com/page/10/
+li.next a 不存在，翻页结束
+点击翻页共 10 页、100 条；next 按钮在第 10 页用完
+URL 规律访问 10 页：100 条；与点击翻页结果一致：True
+第 1 条： “The world as we have created it is a process of our thinkin | Albert Einstein
+已保存 data/quotes.csv： 100 条
+已保存 screenshots/quotes_page1.png

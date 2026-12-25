@@ -1,0 +1,25 @@
+PS C:\Users\19737\Desktop\工作区\spider_lab12> C:\Users\19737\AppData\Local\Python\pythoncore-3.14-64\python.exe task2_infinite_scroll.py
+第  1 轮：当前  12 个商品，去重累计  12 条，新增 12，scrollHeight=2016
+第  2 轮：当前  24 个商品，去重累计  12 条，新增  0，scrollHeight=2296
+第  3 轮：当前  36 个商品，去重累计  22 条，新增 10，scrollHeight=3233
+第  4 轮：当前  48 个商品，去重累计  32 条，新增 10，scrollHeight=4153
+第  5 轮：当前  60 个商品，去重累计  42 条，新增 10，scrollHeight=5089
+第  6 轮：当前  72 个商品，去重累计  52 条，新增 10，scrollHeight=6050
+第  7 轮：当前  84 个商品，去重累计  62 条，新增 10，scrollHeight=6986
+第  8 轮：当前  96 个商品，去重累计  72 条，新增 10，scrollHeight=7923
+第  9 轮：当前 108 个商品，去重累计  82 条，新增 10，scrollHeight=8859
+第 10 轮：当前 120 个商品，去重累计  92 条，新增 10，scrollHeight=9795
+第 11 轮：当前 132 个商品，去重累计 102 条，新增 10，scrollHeight=10731
+第 12 轮：当前 144 个商品，去重累计 112 条，新增 10，scrollHeight=11659
+第 13 轮：当前 156 个商品，去重累计 122 条，新增 10，scrollHeight=12604
+第 14 轮：当前 168 个商品，去重累计 132 条，新增 10，scrollHeight=13532
+第 15 轮：当前 168 个商品，去重累计 132 条，新增  0，scrollHeight=14212
+第 16 轮：当前 180 个商品，去重累计 142 条，新增 10，scrollHeight=14476
+第 17 轮：当前 199 个商品，去重累计 147 条，新增  5，scrollHeight=16045
+第 18 轮：当前 199 个商品，去重累计 147 条，新增  0，scrollHeight=16053
+第 19 轮：当前 199 个商品，去重累计 147 条，新增  0，scrollHeight=16053
+连续 2 轮新增为 0，停止滚动
+共滚动 19 轮，采集去重商品 147 条，已保存 data/scroll_products.csv
+   1 Chaz Kangeroo Hoodie $52 https://scrapingcourse.com/ecommerce/product/chaz-kangeroo-hoodie
+   2 Teton Pullover Hoodie $70 https://scrapingcourse.com/ecommerce/product/teton-pullover-hoodie
+   3 Bruno Compete Hoodie $63 https://scrapingcourse.com/ecommerce/product/bruno-compete-hoodie

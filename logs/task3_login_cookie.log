@@ -1,0 +1,14 @@
+PS C:\Users\19737\Desktop\工作区\spider_lab12> C:\Users\19737\AppData\Local\Python\pythoncore-3.14-64\python.exe task3_login_cookie.py
+登录页标题： 登录  URL： http://47.94.134.73/login
+登录后 URL： http://47.94.134.73/
+登录后标题： 豆瓣新书速递‑数据可视化平台
+出现“欢迎用户：abc01”： True
+出现“退出登录”： True
+登录后 Cookie 名称： ['session'] 数量= 1
+已保存登录状态：login_state.json，大小 320 字节
+已保存 screenshots/login_success.png
+无 Cookie 访问 / 得到 URL： http://47.94.134.73/login  标题： 登录
+无 Cookie 被重定向到登录页： True
+带 Cookie 访问 URL： http://47.94.134.73/  标题： 豆瓣新书速递‑数据可视化平台
+带 Cookie 仍显示“欢迎用户：abc01”： True
+带 Cookie 页面行数： 10
